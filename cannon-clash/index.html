@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cannon Clash — 탱크 포격 게임 · Topster</title>
+<meta name="description" content="Cannon Clash — 지형을 부수며 겨루는 탱크 포격 게임. Android, 개발자 Topster.">
+<meta name="theme-color" content="#0F141B" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#F3F6FA" media="(prefers-color-scheme: light)">
+<style>
+  :root{
+    --bg:#F3F6FA; --card:#FFFFFF; --text:#111A24; --muted:#5A6A7B;
+    --line:#DCE5EF; --accent:#B8862B; --accent-soft:#FBF1DC;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0F141B; --card:#161D26; --text:#F2F6FA; --muted:#9AA9BA;
+      --line:#2C3846; --accent:#E8C273; --accent-soft:#2C2416;
+    }
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",Roboto,sans-serif;
+    line-height:1.75; font-size:16px;
+  }
+  .wrap{max-width:720px; margin:0 auto; padding:28px 18px 56px}
+  .brand{display:flex; align-items:center; gap:14px; margin:16px 0 6px}
+  .mark{
+    width:56px; height:56px; flex:0 0 56px; border-radius:15px;
+    background:linear-gradient(145deg,#1F2732,#0F141B);
+    display:flex; align-items:center; justify-content:center;
+    border:1px solid var(--line);
+  }
+  .mark svg{width:32px; height:32px}
+  h1{font-size:26px; margin:0; letter-spacing:-0.02em}
+  .sub{color:var(--muted); font-size:14px; margin:4px 0 24px}
+  .card{background:var(--card); border:1px solid var(--line); border-radius:14px; padding:22px 20px; margin:0 0 16px}
+  h2{font-size:17px; margin:0 0 10px}
+  p{margin:8px 0}
+  ul{margin:8px 0; padding-left:20px}
+  li{margin:6px 0}
+  a{color:var(--accent)}
+  .note{background:var(--accent-soft); border-radius:10px; padding:12px 14px; font-size:14.5px}
+  .note p{margin:0}
+  footer{color:var(--muted); font-size:13px; text-align:center; padding-top:16px; line-height:1.9}
+  footer a{color:var(--muted)}
+  .links{display:flex; gap:10px; flex-wrap:wrap; margin-top:12px}
+  .links a{
+    display:inline-block; border:1px solid var(--line); border-radius:999px;
+    padding:8px 16px; text-decoration:none; font-size:14.5px; color:var(--text);
+  }
+  .links a.primary{background:var(--accent); border-color:var(--accent); color:#1A1408; font-weight:600}
+  @media (min-width:640px){
+    .wrap{padding:40px 24px 72px}
+    h1{font-size:30px}
+    .card{padding:26px 28px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand">
+    <div class="mark" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#E8C273" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="13" r="5"/>
+        <path d="M12 3.5v3M10 8h4M4 13h2M18 13h2M5.6 20l1.5-2M18.4 20l-1.5-2"/>
+      </svg>
+    </div>
+    <div>
+      <h1>Cannon Clash</h1>
+      <p class="sub">지형을 부수며 겨루는 탱크 포격 게임 · Android</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>게임 소개</h2>
+    <p>바람을 읽고 각도와 힘을 맞춰 상대 탱크를 노리는 턴제 포격 게임입니다.</p>
+    <ul>
+      <li><b>혼자서</b> 단계별 AI 탱크와 겨루고, <b>한 대의 휴대폰</b>으로 두 사람이 번갈아 대전할 수 있습니다.</li>
+      <li>지형이 실제로 부서지고, 일반탄·바운스탄·드릴탄·특수탄으로 공략 방법이 달라집니다.</li>
+      <li>이긴 코인으로 탱크의 공격력·체력을 올리고 도색을 바꿀 수 있습니다.</li>
+      <li>인터넷 없이도 플레이할 수 있으며, 회원가입이나 로그인이 없습니다.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>광고 안내</h2>
+    <p>게임은 무료로 제공되며 화면 하단의 배너 광고(Google AdMob)로 운영합니다. 보상형 광고는 <b>이용자가 직접 눌렀을 때만</b> 재생되고, 보지 않아도 모든 단계를 플레이할 수 있습니다.</p>
+    <div class="note"><p>앱은 이름·전화번호·위치·연락처·사진을 수집하지 않습니다. 자세한 내용은 개인정보처리방침을 참고하세요.</p></div>
+    <div class="links">
+      <a class="primary" href="privacy.html">개인정보처리방침</a>
+      <a href="mailto:youngsujoa1@gmail.com">문의 메일</a>
+      <a href="/">개발자 Topster</a>
+    </div>
+  </div>
+
+  <footer>
+    Topster · <a href="mailto:youngsujoa1@gmail.com">youngsujoa1@gmail.com</a>
+  </footer>
+</div>
+</body>
+</html>
