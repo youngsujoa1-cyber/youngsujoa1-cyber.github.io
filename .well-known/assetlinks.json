@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.youngsu.pinlink",
+      "sha256_cert_fingerprints": [
+        "A4:8E:47:8C:8F:03:4F:05:F4:14:D5:33:C5:83:EF:E9:4C:C2:1B:12:49:D3:88:EC:14:74:59:DF:EE:94:93:2D",
+        "48:CE:06:87:23:3B:19:21:05:10:10:6C:A6:F3:43:DD:56:52:DA:13:39:7F:80:3F:64:8B:EC:F3:A3:8D:D0:E6"
+      ]
+    }
+  }
+]
